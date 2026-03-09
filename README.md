@@ -47,6 +47,8 @@ Data Volume
 # 🧠 Data Model
 The project uses a **Galaxy Schema (Fact Constellation Model)** to analyze multiple business processes.
 
+<img width="2925" height="1625" alt="image" src="https://github.com/user-attachments/assets/e6cb64b8-7f3d-4d10-bcba-9a8a24231ace" />
+
 Fact Tables
 - Fact Sales
 - Fact Leads
